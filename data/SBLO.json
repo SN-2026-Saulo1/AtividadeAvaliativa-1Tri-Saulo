@@ -1,241 +1,34 @@
 {
-  "updated_at": "2026-12-14T03:01:45.837573+00:00",
+  "updated_at": "2026-12-15T09:18:32.719806+00:00",
   "airport_icao": "SBLO",
   "airport_name": "Londrina",
   "source": "AviationStack",
   "arrivals": [
     {
-      "callsign": "JJ3690",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T23:40:00+00:00",
-      "time_iso": "2026-12-13T23:35:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "JJ3854",
-      "airline": "LATAM Airlines",
-      "airport": "SBSP",
-      "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-13T21:30:00+00:00",
-      "time_iso": "2026-12-13T21:30:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "TP6293",
-      "airline": "TAP Air Portugal",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T23:40:00+00:00",
-      "time_iso": "2026-12-13T23:35:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "QR5257",
-      "airline": "Qatar Airways",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T23:40:00+00:00",
-      "time_iso": "2026-12-13T23:35:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "DL6271",
-      "airline": "Delta Air Lines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T23:40:00+00:00",
-      "time_iso": "2026-12-13T23:35:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "AR8170",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T23:40:00+00:00",
-      "time_iso": "2026-12-13T23:35:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "JJ3462",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T17:30:00+00:00",
-      "time_iso": "2026-12-13T17:38:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "LA3690",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T23:40:00+00:00",
-      "time_iso": "2026-12-13T23:40:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "LA3854",
-      "airline": "LATAM Airlines",
-      "airport": "SBSP",
-      "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-13T21:30:00+00:00",
-      "time_iso": "2026-12-13T21:30:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "JJ3120",
-      "airline": "LATAM Airlines",
-      "airport": "SBSP",
-      "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-13T12:40:00+00:00",
-      "time_iso": "2026-12-13T12:39:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "AD2654",
-      "airline": "Azul",
-      "airport": "SBKP",
-      "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-13T19:00:00+00:00",
-      "time_iso": "2026-12-13T18:34:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "QR5116",
-      "airline": "Qatar Airways",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T17:30:00+00:00",
-      "time_iso": "2026-12-13T17:38:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "IB6765",
-      "airline": "Iberia",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T17:30:00+00:00",
-      "time_iso": "2026-12-13T17:38:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "DL6202",
-      "airline": "Delta Air Lines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T17:30:00+00:00",
-      "time_iso": "2026-12-13T17:38:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "AR8165",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T17:30:00+00:00",
-      "time_iso": "2026-12-13T17:38:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "AM8536",
-      "airline": "Aeromexico",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T17:30:00+00:00",
-      "time_iso": "2026-12-13T17:38:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "LA3462",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T17:30:00+00:00",
-      "time_iso": "2026-12-13T17:30:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "AD2720",
-      "airline": "Azul",
-      "airport": "SBCT",
-      "airport_name": "Curitiba",
-      "scheduled": "2026-12-13T15:05:00+00:00",
-      "time_iso": "2026-12-13T14:47:00+00:00",
-      "status": "pousado"
-    },
-    {
       "callsign": "LA3120",
       "airline": "LATAM Airlines",
       "airport": "SBSP",
       "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-13T12:40:00+00:00",
-      "time_iso": "2026-12-13T12:40:00+00:00",
-      "status": "pousado"
+      "scheduled": "2026-12-15T12:40:00+00:00",
+      "time_iso": "2026-12-15T12:40:00+00:00",
+      "status": "programado"
     },
     {
-      "callsign": "QR5245",
+      "callsign": "QR4848",
       "airline": "Qatar Airways",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T09:45:00+00:00",
-      "time_iso": "2026-12-13T09:45:00+00:00",
+      "scheduled": "2026-12-15T09:10:00+00:00",
+      "time_iso": "2026-12-15T09:10:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "DL6113",
+      "callsign": "DL6107",
       "airline": "Delta Air Lines",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T09:45:00+00:00",
-      "time_iso": "2026-12-13T09:45:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "VS7712",
-      "airline": "Virgin Atlantic",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T09:45:00+00:00",
-      "time_iso": "2026-12-13T09:45:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "LX9741",
-      "airline": "Swiss",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T17:30:00+00:00",
-      "time_iso": "2026-12-13T17:38:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "JL5559",
-      "airline": "Japan Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T09:45:00+00:00",
-      "time_iso": "2026-12-13T09:45:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "DL6115",
-      "airline": "Delta Air Lines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T09:45:00+00:00",
-      "time_iso": "2026-12-13T09:45:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "BA7641",
-      "airline": "British Airways",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T09:45:00+00:00",
-      "time_iso": "2026-12-13T09:45:00+00:00",
+      "scheduled": "2026-12-15T09:10:00+00:00",
+      "time_iso": "2026-12-15T09:10:00+00:00",
       "status": "programado"
     },
     {
@@ -243,8 +36,71 @@
       "airline": "Aerolineas Argentinas",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T09:45:00+00:00",
-      "time_iso": "2026-12-13T09:45:00+00:00",
+      "scheduled": "2026-12-15T09:10:00+00:00",
+      "time_iso": "2026-12-15T09:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "VS7712",
+      "airline": "Virgin Atlantic",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-15T09:10:00+00:00",
+      "time_iso": "2026-12-15T09:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "QR5247",
+      "airline": "Qatar Airways",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-15T09:10:00+00:00",
+      "time_iso": "2026-12-15T09:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "JL5559",
+      "airline": "Japan Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-15T09:10:00+00:00",
+      "time_iso": "2026-12-15T09:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "DL6113",
+      "airline": "Delta Air Lines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-15T09:10:00+00:00",
+      "time_iso": "2026-12-15T09:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "BA7641",
+      "airline": "British Airways",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-15T09:10:00+00:00",
+      "time_iso": "2026-12-15T09:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AD5980",
+      "airline": "Azul",
+      "airport": "SBJD",
+      "airport_name": "SBJD",
+      "scheduled": "2026-12-15T04:15:00+00:00",
+      "time_iso": "2026-12-15T05:28:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AD4733",
+      "airline": "Azul",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-15T10:20:00+00:00",
+      "time_iso": "2026-12-15T10:20:00+00:00",
       "status": "programado"
     },
     {
@@ -252,26 +108,17 @@
       "airline": "GOL",
       "airport": "SBSP",
       "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-13T10:10:00+00:00",
-      "time_iso": "2026-12-13T09:59:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "AD4733",
-      "airline": "Azul",
-      "airport": "SBKP",
-      "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-13T10:20:00+00:00",
-      "time_iso": "2026-12-13T10:15:00+00:00",
-      "status": "pousado"
+      "scheduled": "2026-12-15T10:05:00+00:00",
+      "time_iso": "2026-12-15T10:05:00+00:00",
+      "status": "programado"
     },
     {
       "callsign": "LA3458",
       "airline": "LATAM Airlines",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T09:45:00+00:00",
-      "time_iso": "2026-12-13T09:45:00+00:00",
+      "scheduled": "2026-12-15T09:10:00+00:00",
+      "time_iso": "2026-12-15T09:10:00+00:00",
       "status": "programado"
     },
     {
@@ -279,226 +126,289 @@
       "airline": "Azul",
       "airport": "SBCT",
       "airport_name": "Curitiba",
-      "scheduled": "2026-12-13T10:15:00+00:00",
-      "time_iso": "2026-12-13T10:06:00+00:00",
+      "scheduled": "2026-12-15T07:25:00+00:00",
+      "time_iso": "2026-12-15T07:25:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "JJ3854",
+      "airline": "LATAM Airlines",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-14T21:30:00+00:00",
+      "time_iso": "2026-12-14T21:48:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "JJ3462",
+      "airline": "LATAM Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T17:20:00+00:00",
+      "time_iso": "2026-12-14T17:32:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "LA3854",
+      "airline": "LATAM Airlines",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-14T21:30:00+00:00",
+      "time_iso": "2026-12-14T21:30:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "JJ3120",
+      "airline": "LATAM Airlines",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-14T12:40:00+00:00",
+      "time_iso": "2026-12-14T12:53:00+00:00",
+      "status": "em voo"
+    },
+    {
+      "callsign": "AD2654",
+      "airline": "Azul",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-14T19:00:00+00:00",
+      "time_iso": "2026-12-14T19:58:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "QR5116",
+      "airline": "Qatar Airways",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T17:20:00+00:00",
+      "time_iso": "2026-12-14T17:32:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "LX9741",
+      "airline": "Swiss",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T17:20:00+00:00",
+      "time_iso": "2026-12-14T17:32:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "IB6765",
+      "airline": "Iberia",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T17:20:00+00:00",
+      "time_iso": "2026-12-14T17:32:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "DL6202",
+      "airline": "Delta Air Lines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T17:20:00+00:00",
+      "time_iso": "2026-12-14T17:32:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "AR8165",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T17:20:00+00:00",
+      "time_iso": "2026-12-14T17:32:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "AM8536",
+      "airline": "Aeromexico",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T17:20:00+00:00",
+      "time_iso": "2026-12-14T17:32:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "LA3462",
+      "airline": "LATAM Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T17:20:00+00:00",
+      "time_iso": "2026-12-14T17:20:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "JJ3458",
+      "airline": "LATAM Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:10:00+00:00",
+      "time_iso": "2026-12-14T08:57:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "AD2720",
+      "airline": "Azul",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-14T15:05:00+00:00",
+      "time_iso": "2026-12-14T14:54:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "LA3120",
+      "airline": "LATAM Airlines",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-14T12:40:00+00:00",
+      "time_iso": "2026-12-14T12:40:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "QR5247",
+      "airline": "Qatar Airways",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:10:00+00:00",
+      "time_iso": "2026-12-14T08:57:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "VS7712",
+      "airline": "Virgin Atlantic",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:10:00+00:00",
+      "time_iso": "2026-12-14T08:57:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "QR5245",
+      "airline": "Qatar Airways",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:10:00+00:00",
+      "time_iso": "2026-12-14T08:57:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "JL5559",
+      "airline": "Japan Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:10:00+00:00",
+      "time_iso": "2026-12-14T08:57:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "DL6113",
+      "airline": "Delta Air Lines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:10:00+00:00",
+      "time_iso": "2026-12-14T08:57:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "BA7641",
+      "airline": "British Airways",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:10:00+00:00",
+      "time_iso": "2026-12-14T08:57:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "AR8310",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:10:00+00:00",
+      "time_iso": "2026-12-14T08:57:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "AD4733",
+      "airline": "Azul",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-14T10:20:00+00:00",
+      "time_iso": "2026-12-14T10:18:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "G31206",
+      "airline": "GOL",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-14T10:05:00+00:00",
+      "time_iso": "2026-12-14T09:46:00+00:00",
+      "status": "em voo"
+    },
+    {
+      "callsign": "LA3458",
+      "airline": "LATAM Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:10:00+00:00",
+      "time_iso": "2026-12-14T09:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AD4756",
+      "airline": "Azul",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-14T07:25:00+00:00",
+      "time_iso": "2026-12-14T07:21:00+00:00",
       "status": "pousado"
     }
   ],
   "departures": [
     {
-      "callsign": "LA3691",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-14T04:30:00+00:00",
-      "time_iso": "2026-12-14T04:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "QR8467",
-      "airline": "Qatar Airways",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-14T04:30:00+00:00",
-      "time_iso": "2026-12-14T04:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR8236",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-14T04:30:00+00:00",
-      "time_iso": "2026-12-14T04:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AM8537",
-      "airline": "Aeromexico",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-14T04:30:00+00:00",
-      "time_iso": "2026-12-14T04:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "JJ3463",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T18:10:00+00:00",
-      "time_iso": "2026-12-13T18:36:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "JJ3121",
-      "airline": "LATAM Airlines",
-      "airport": "SBSP",
-      "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-13T13:25:00+00:00",
-      "time_iso": "2026-12-13T13:33:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "AD4650",
-      "airline": "Azul",
-      "airport": "SBKP",
-      "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-13T19:30:00+00:00",
-      "time_iso": "2026-12-13T19:24:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "JJ3459",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T10:25:00+00:00",
-      "time_iso": "2026-12-13T12:04:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "LA3463",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T18:10:00+00:00",
-      "time_iso": "2026-12-13T18:10:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "VS7724",
-      "airline": "Virgin Atlantic",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T18:10:00+00:00",
-      "time_iso": "2026-12-13T18:36:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "QR8466",
-      "airline": "Qatar Airways",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T18:10:00+00:00",
-      "time_iso": "2026-12-13T18:36:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "JL5557",
-      "airline": "Japan Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T18:10:00+00:00",
-      "time_iso": "2026-12-13T18:36:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "DL7395",
-      "airline": "Delta Air Lines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T18:10:00+00:00",
-      "time_iso": "2026-12-13T18:36:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "AR8254",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T18:10:00+00:00",
-      "time_iso": "2026-12-13T18:36:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "AD2721",
-      "airline": "Azul",
-      "airport": "SBCT",
-      "airport_name": "Curitiba",
-      "scheduled": "2026-12-13T15:35:00+00:00",
-      "time_iso": "2026-12-13T15:31:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "JJ3855",
-      "airline": "LATAM Airlines",
-      "airport": "SBSP",
-      "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-13T07:55:00+00:00",
-      "time_iso": "2026-12-13T07:56:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "LA3121",
-      "airline": "LATAM Airlines",
-      "airport": "SBSP",
-      "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-13T13:25:00+00:00",
-      "time_iso": "2026-12-13T13:25:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "JJ3691",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T04:30:00+00:00",
-      "time_iso": "2026-12-13T05:00:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "AD9353",
-      "airline": "Azul",
-      "airport": "SBRF",
-      "airport_name": "Recife",
-      "scheduled": "2026-12-13T11:00:00+00:00",
-      "time_iso": "2026-12-13T11:28:00+00:00",
-      "status": "pousado"
-    },
-    {
       "callsign": "AD4584",
       "airline": "Azul",
       "airport": "SBKP",
       "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-13T11:05:00+00:00",
-      "time_iso": "2026-12-13T11:18:00+00:00",
-      "status": "pousado"
+      "scheduled": "2026-12-15T11:05:00+00:00",
+      "time_iso": "2026-12-15T11:05:00+00:00",
+      "status": "programado"
     },
     {
       "callsign": "G31207",
       "airline": "GOL",
       "airport": "SBSP",
       "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-13T10:55:00+00:00",
-      "time_iso": "2026-12-13T11:02:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "AD4757",
-      "airline": "Azul",
-      "airport": "SBCT",
-      "airport_name": "Curitiba",
-      "scheduled": "2026-12-13T10:45:00+00:00",
-      "time_iso": "2026-12-13T10:56:00+00:00",
-      "status": "pousado"
+      "scheduled": "2026-12-15T10:45:00+00:00",
+      "time_iso": "2026-12-15T10:45:00+00:00",
+      "status": "programado"
     },
     {
       "callsign": "LA3459",
       "airline": "LATAM Airlines",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T10:25:00+00:00",
-      "time_iso": "2026-12-13T10:25:00+00:00",
-      "status": "em voo"
+      "scheduled": "2026-12-15T09:50:00+00:00",
+      "time_iso": "2026-12-15T09:50:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "DL6158",
+      "airline": "Delta Air Lines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-15T09:50:00+00:00",
+      "time_iso": "2026-12-15T09:50:00+00:00",
+      "status": "programado"
     },
     {
       "callsign": "TP6294",
       "airline": "TAP Air Portugal",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T10:25:00+00:00",
-      "time_iso": "2026-12-13T12:04:00+00:00",
+      "scheduled": "2026-12-15T09:50:00+00:00",
+      "time_iso": "2026-12-15T09:50:00+00:00",
       "status": "programado"
     },
     {
@@ -506,8 +416,8 @@
       "airline": "Qatar Airways",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T10:25:00+00:00",
-      "time_iso": "2026-12-13T12:04:00+00:00",
+      "scheduled": "2026-12-15T09:50:00+00:00",
+      "time_iso": "2026-12-15T09:50:00+00:00",
       "status": "programado"
     },
     {
@@ -515,8 +425,8 @@
       "airline": "Swiss",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T10:25:00+00:00",
-      "time_iso": "2026-12-13T12:04:00+00:00",
+      "scheduled": "2026-12-15T09:50:00+00:00",
+      "time_iso": "2026-12-15T09:50:00+00:00",
       "status": "programado"
     },
     {
@@ -524,8 +434,8 @@
       "airline": "Iberia",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T10:25:00+00:00",
-      "time_iso": "2026-12-13T12:04:00+00:00",
+      "scheduled": "2026-12-15T09:50:00+00:00",
+      "time_iso": "2026-12-15T09:50:00+00:00",
       "status": "programado"
     },
     {
@@ -533,8 +443,8 @@
       "airline": "British Airways",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T10:25:00+00:00",
-      "time_iso": "2026-12-13T12:04:00+00:00",
+      "scheduled": "2026-12-15T09:50:00+00:00",
+      "time_iso": "2026-12-15T09:50:00+00:00",
       "status": "programado"
     },
     {
@@ -542,8 +452,26 @@
       "airline": "Aerolineas Argentinas",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T10:25:00+00:00",
-      "time_iso": "2026-12-13T12:04:00+00:00",
+      "scheduled": "2026-12-15T09:50:00+00:00",
+      "time_iso": "2026-12-15T09:50:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AD5981",
+      "airline": "Azul",
+      "airport": "SBJD",
+      "airport_name": "SBJD",
+      "scheduled": "2026-12-15T04:45:00+00:00",
+      "time_iso": "2026-12-15T04:45:00+00:00",
+      "status": "em voo"
+    },
+    {
+      "callsign": "AD4757",
+      "airline": "Azul",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-15T08:05:00+00:00",
+      "time_iso": "2026-12-15T08:05:00+00:00",
       "status": "programado"
     },
     {
@@ -551,26 +479,269 @@
       "airline": "LATAM Airlines",
       "airport": "SBSP",
       "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-13T07:55:00+00:00",
-      "time_iso": "2026-12-13T07:55:00+00:00",
+      "scheduled": "2026-12-15T07:30:00+00:00",
+      "time_iso": "2026-12-15T07:30:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "JJ3463",
+      "airline": "LATAM Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T18:05:00+00:00",
+      "time_iso": "2026-12-14T18:24:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "JJ3121",
+      "airline": "LATAM Airlines",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-14T13:25:00+00:00",
+      "time_iso": "2026-12-14T13:47:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "AD4650",
+      "airline": "Azul",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-14T19:30:00+00:00",
+      "time_iso": "2026-12-14T20:42:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "LA3460",
+      "airline": "LATAM Airlines",
+      "airport": "SBFI",
+      "airport_name": "Foz do Iguacu",
+      "scheduled": "2026-12-14T12:40:00+00:00",
+      "time_iso": "2026-12-14T12:40:00+00:00",
       "status": "em voo"
+    },
+    {
+      "callsign": "LA3463",
+      "airline": "LATAM Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T18:05:00+00:00",
+      "time_iso": "2026-12-14T18:05:00+00:00",
+      "status": "em voo"
+    },
+    {
+      "callsign": "AR8254",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T18:05:00+00:00",
+      "time_iso": "2026-12-14T18:24:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "VS7724",
+      "airline": "Virgin Atlantic",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T18:05:00+00:00",
+      "time_iso": "2026-12-14T18:24:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "QR8466",
+      "airline": "Qatar Airways",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T18:05:00+00:00",
+      "time_iso": "2026-12-14T18:24:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "JL5557",
+      "airline": "Japan Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T18:05:00+00:00",
+      "time_iso": "2026-12-14T18:24:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "DL7395",
+      "airline": "Delta Air Lines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T18:05:00+00:00",
+      "time_iso": "2026-12-14T18:24:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "JJ3459",
+      "airline": "LATAM Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:50:00+00:00",
+      "time_iso": "2026-12-14T09:53:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "AD2721",
+      "airline": "Azul",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-14T15:35:00+00:00",
+      "time_iso": "2026-12-14T16:02:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "JJ3855",
+      "airline": "LATAM Airlines",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-14T07:10:00+00:00",
+      "time_iso": "2026-12-14T07:12:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "LA3121",
+      "airline": "LATAM Airlines",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-14T13:25:00+00:00",
+      "time_iso": "2026-12-14T13:25:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "JJ3691",
+      "airline": "LATAM Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T04:30:00+00:00",
+      "time_iso": "2026-12-14T04:35:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "AD4584",
+      "airline": "Azul",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-14T11:05:00+00:00",
+      "time_iso": "2026-12-14T11:05:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G31207",
+      "airline": "GOL",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-14T10:45:00+00:00",
+      "time_iso": "2026-12-14T10:53:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "LA3459",
+      "airline": "LATAM Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:50:00+00:00",
+      "time_iso": "2026-12-14T09:50:00+00:00",
+      "status": "em voo"
+    },
+    {
+      "callsign": "DL6158",
+      "airline": "Delta Air Lines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:50:00+00:00",
+      "time_iso": "2026-12-14T09:50:00+00:00",
+      "status": "em voo"
+    },
+    {
+      "callsign": "TP6294",
+      "airline": "TAP Air Portugal",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:50:00+00:00",
+      "time_iso": "2026-12-14T09:53:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "QR5207",
+      "airline": "Qatar Airways",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:50:00+00:00",
+      "time_iso": "2026-12-14T09:53:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "LX9740",
+      "airline": "Swiss",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:50:00+00:00",
+      "time_iso": "2026-12-14T09:53:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "IB6766",
+      "airline": "Iberia",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:50:00+00:00",
+      "time_iso": "2026-12-14T09:53:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "BA7640",
+      "airline": "British Airways",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:50:00+00:00",
+      "time_iso": "2026-12-14T09:53:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "AR8221",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-14T09:50:00+00:00",
+      "time_iso": "2026-12-14T09:53:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "AD4757",
+      "airline": "Azul",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-14T08:05:00+00:00",
+      "time_iso": "2026-12-14T08:00:00+00:00",
+      "status": "pousado"
+    },
+    {
+      "callsign": "LA3855",
+      "airline": "LATAM Airlines",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-14T07:10:00+00:00",
+      "time_iso": "2026-12-14T07:10:00+00:00",
+      "status": "pousado"
     },
     {
       "callsign": "LA3691",
       "airline": "LATAM Airlines",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T04:30:00+00:00",
-      "time_iso": "2026-12-13T04:30:00+00:00",
-      "status": "em voo"
+      "scheduled": "2026-12-14T04:30:00+00:00",
+      "time_iso": "2026-12-14T04:30:00+00:00",
+      "status": "pousado"
     },
     {
       "callsign": "QR8467",
       "airline": "Qatar Airways",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T04:30:00+00:00",
-      "time_iso": "2026-12-13T05:00:00+00:00",
+      "scheduled": "2026-12-14T04:30:00+00:00",
+      "time_iso": "2026-12-14T04:35:00+00:00",
       "status": "pousado"
     },
     {
@@ -578,8 +749,8 @@
       "airline": "Aerolineas Argentinas",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T04:30:00+00:00",
-      "time_iso": "2026-12-13T05:00:00+00:00",
+      "scheduled": "2026-12-14T04:30:00+00:00",
+      "time_iso": "2026-12-14T04:35:00+00:00",
       "status": "pousado"
     },
     {
@@ -587,8 +758,8 @@
       "airline": "Aeromexico",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-13T04:30:00+00:00",
-      "time_iso": "2026-12-13T05:00:00+00:00",
+      "scheduled": "2026-12-14T04:30:00+00:00",
+      "time_iso": "2026-12-14T04:35:00+00:00",
       "status": "pousado"
     }
   ]
